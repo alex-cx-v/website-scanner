@@ -1,0 +1,213 @@
+/* =========================================================
+   Global layouts theme stylesheets rules
+   ========================================================= */
+
+Screen {
+    background: #000000;
+    color: #ffffff;
+}
+
+Horizontal {
+    height: 3;
+    padding: 0 1;
+    background: #050505;
+}
+
+/* User entry text fields styling blocks */
+#url_input, #journal_search {
+    width: 1fr;
+    border: solid #222222;
+    background: #000000;
+    color: #ffffff;
+}
+
+#url_input:focus, #journal_search:focus {
+    border: solid #ff0000;
+}
+
+#journal_search_bar {
+    height: 3;
+}
+
+#journal_search {
+    width: 75fr;
+}
+
+/* Toggle Switch layout alignment rules */
+#switch_container {
+    width: auto;
+    height: 3;
+    layout: horizontal;     
+    align: center middle;   
+    padding-left: 2;        
+    padding-right: 1;       
+}
+
+#switch_label {
+    color: #ffffff;
+    height: 1;
+    margin-right: 1;        
+}
+
+#highlight_toggle {
+    background: transparent !important;
+    border: none !important;
+    height: auto;
+}
+
+#highlight_toggle > .switch--slider {
+    background: #222222 !important;
+    color: #ffffff !important;
+}
+
+#highlight_toggle.-on > .switch--slider {
+    background: #ff0000 !important;
+    color: #ffffff !important;
+}
+
+#highlight_toggle.-on:hover > .switch--slider {
+    background: #ff3333 !important;
+}
+
+#highlight_toggle:focus > .switch--slider {
+    border: solid #ffffff 10% !important;
+}
+
+/* Button style block descriptors */
+Button {
+    margin-left: 1;
+    background: #101010;
+    color: #ffffff;
+    border: solid #222222;
+}
+
+Button:hover {
+    background: #1a1a1a;
+    border: solid #ff0000;
+    color: #ffffff;
+}
+
+#analyze_btn {
+    background: #202020;
+    border: solid #ff0000;
+    color: #ffffff;        
+}
+
+#journal_actions_bar {
+    height: 3;
+    margin-top: 1;
+    margin-bottom: 1;
+}
+
+/* Dual layout partition sizes rules (50/50 split constraints) */
+#table_wrapper {
+    height: 1fr;
+    max-height: 42vh;
+    overflow-y: scroll;
+}
+
+DataTable {
+    background: #000000;
+    border: solid #151515;
+    color: #ffffff;        
+    height: 100%;
+}
+
+#log_wrapper {
+    height: 1fr;
+    max-height: 42vh;
+    overflow-y: scroll;
+}
+
+#journal_log {
+    height: 100%;
+}
+
+#result_log {
+    height: 1fr;
+    overflow-y: auto;
+}
+
+RichLog {
+    background: #000000;   
+    border: solid #151515; 
+    color: #ffffff;        
+    padding: 1;
+}
+
+/* Internal table sub-component design grids overrides */
+DataTable > .datatable--header {
+    background: #ff000070; 
+    color: #ffffff;        
+    text-style: bold;
+}
+
+DataTable > .datatable--header-hover {
+    background: #a02828;
+    color: #ffffff;
+}
+
+DataTable .datatable--cursor {
+    background: #202020;   
+    color: #ffffff;
+}
+
+/* Tab component interfaces overrides classes */
+TabbedContent {
+    background: #000000;
+}
+
+TabbedContentTabs {
+    background: #050505 !important;
+}
+
+TabbedContent Tab {
+    background: transparent !important;
+    color: #ffffff !important; 
+}
+
+TabbedContent Tab.-active {
+    background: transparent !important;
+    color: #ffffff !important; 
+    text-style: bold !important;
+}
+
+TabbedContentTabsUnderline {
+    background: #ff0000 !important;
+}
+
+/* Base screen footer indicators setups */
+#hotkey_bar {
+    dock: bottom;
+    height: 1;
+    padding-left: 1;
+    background: #050505;
+    color: #ffffff;        
+    border-top: solid #ff0000;
+}
+
+Footer {
+    background: #050505;
+    color: #ffffff;        
+}
+
+Footer > .footer--highlight {
+    background: #ff0000;
+    color: #000000;        
+}
+
+Footer > .footer--key {
+    color: #ffffff;        
+    text-style: bold;
+}
+
+/* Custom layout scrollbar elements appearance styling config */
+RichLog, DataTable, Vertical {
+    scrollbar-background: #000000;
+    scrollbar-background-hover: #000000;
+    scrollbar-background-active: #050505;
+
+    scrollbar-color: #333333;               
+    scrollbar-color-hover: #555555;         
+    scrollbar-color-active: #ff3333;        
+}
